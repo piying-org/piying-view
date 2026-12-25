@@ -1,3 +1,10 @@
+## [2.16.15](https://github.com/piying-org/piying-view/compare/2.16.14...2.16.15) (2026-12-25)
+
+### Bug Fixes
+
+* jsonschema ([d88c412](https://github.com/piying-org/piying-view/commit/d88c4126ccede6ff09ee72d8ac4dfbab470d8df4))
+* jsonschema ([2f8b855](https://github.com/piying-org/piying-view/commit/2f8b855b68232a28c434f653ee8155944dbf096f))
+
 ## [2.16.14](https://github.com/piying-org/piying-view/compare/2.16.13...2.16.14) (2026-09-21)
 
 ### Bug Fixes
