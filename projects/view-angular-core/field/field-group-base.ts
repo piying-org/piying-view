@@ -65,7 +65,9 @@ export class FieldGroupbase<TValue = any> extends AbstractControl<TValue> {
     this._updateValue(this.getInitValue(value), UpdateType.init);
   }
   override reset(value?: any): void {
-    this._updateValue(this.getInitValue(value), UpdateType.reset);
+    const initValue = this.getInitValue(value);
+    this._updateValue(initValue, UpdateType.reset);
+    this.value$$.resetPrev(initValue);
   }
   /** @internal */
   _reduceChildren(

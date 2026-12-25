@@ -441,7 +441,8 @@ export abstract class AbstractControl<TValue = any> {
     this.selfDirty$.set(false);
   }
 
-  reset(_value?: any) {
+  reset(value?: any) {
+    this.value$$.resetPrev(this.getInitValue(value));
     this.pendingStatus.set(InitPendingValue);
   }
 

@@ -108,6 +108,7 @@ export class FieldLogicGroup<TValue = any> extends FieldArray<TValue> {
   override reset(value?: any[]): void {
     const initValue = this.getInitValue(value);
     this.#updateValue(initValue, UpdateType.reset);
+    this.value$$.resetPrev(initValue);
   }
   override getRawValue(mode: ValueType = ValueType.allPartialValid) {
     const value = this.getValueByType(mode);
